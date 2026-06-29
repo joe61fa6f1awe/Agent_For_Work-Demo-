@@ -1,0 +1,30 @@
+﻿{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Local Agent - Ollama Interactive",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/local_agent.py",
+      "console": "integratedTerminal",
+      "env": {
+        "AGENT_PROVIDER": "ollama",
+        "OLLAMA_MODEL": "qwen2.5:7b"
+      }
+    },
+    {
+      "name": "Local Agent - Demo Question",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/local_agent.py",
+      "console": "integratedTerminal",
+      "args": [
+        "ABC123 現在在哪個工位和設備上"
+      ],
+      "env": {
+        "AGENT_PROVIDER": "ollama",
+        "OLLAMA_MODEL": "qwen2.5:7b"
+      }
+    }
+  ]
+}
